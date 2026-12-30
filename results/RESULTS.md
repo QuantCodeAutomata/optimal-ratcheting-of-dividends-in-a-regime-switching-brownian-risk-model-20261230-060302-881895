@@ -237,6 +237,11 @@ the variance by an order of magnitude.
   Eq. (8.1), (V₂^c̄)' is analytic and V₁¹ - V₁^c̄ is interpolated linearly between nodes.
 - **Figure 8.3 grid.** The paper does not state it; Δx = Δc = 0.025 is used and checked
   against 0.0125.
+- **Orientation of the regions.** In Figures 8.1 and 8.3 the Regime 1 policy continues
+  below the surplus threshold of a rate and raises the rate above it: at c = 12
+  (Figure 8.1) continuation reaches 41.08, and at x = 10 (Figure 8.3(a)) it holds from
+  rate 8.78 upward. At c = 11.5 the Regime 2 band next to ruin ends at 0.60 and the
+  second band starts at 1.55.
 - **Dyadic study.** The continuous-rate value is replaced by the grid value at n = 10;
   sup norms are taken over x in [0, 150]; derivatives are forward differences; κ is the
   largest absolute second difference; L̂ is the largest difference quotient between
