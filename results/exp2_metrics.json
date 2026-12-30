@@ -1,0 +1,31 @@
+{
+  "dx": 0.025,
+  "dc": 0.025,
+  "rate_levels": 341,
+  "right_boundary": 126.45,
+  "policy_iterations": 6860,
+  "levels_inherited": 0,
+  "max_complementarity_residual": 9.88481518859885e-12,
+  "min_value_increment": 0.0,
+  "max_first_omitted_node_gap": -0.02004489276900316,
+  "paper_max_right_boundary": 126.45,
+  "right_boundary_within_paper": true,
+  "residual_bound": 1e-09,
+  "residual_below_bound": true,
+  "regime2_lowest_rate_pattern": "C-A-C-A",
+  "pattern_counts": {
+    "regime1": {
+      "C-A": 340
+    },
+    "regime2": {
+      "C-A-C-A": 43,
+      "C-A": 297
+    }
+  },
+  "second_band_left": 1.5750000000000002,
+  "second_band_left_paper": 1.6,
+  "second_band_left_verdict": "reproduced",
+  "second_band_right": 13.05,
+  "second_band_right_paper": 13.1,
+  "second_band_right_verdict": "reproduced"
+}

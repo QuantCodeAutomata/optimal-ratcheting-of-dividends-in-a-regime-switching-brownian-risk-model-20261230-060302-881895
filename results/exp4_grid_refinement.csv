@@ -1,0 +1,3 @@
+dx,dc,regime1_components,regime2_components,regime2_enclosed,max_complementarity_residual,right_boundary,island_x_min,island_x_max,island_c_min,island_c_max
+0.025,0.025,1,2,1,4.001909915e-12,43.2,0.375,7.575,9.125,12.425
+0.0125,0.0125,1,2,1,8.728018308e-12,43.1625,0.375,7.5875,9.1125,12.4375

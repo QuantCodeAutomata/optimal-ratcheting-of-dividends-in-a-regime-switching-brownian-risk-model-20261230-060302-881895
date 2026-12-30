@@ -1,0 +1,8 @@
+x,continuation_rates,paper_continuation_rates,verdict
+0.5,"[9.475, 10.550]","[9.480, 10.580]",reproduced
+1,"[9.175, 11.250]","[9.180, 11.280]",reproduced
+2,"[9.350, 11.825]","[9.350, 11.850]",reproduced
+4,"[10.325, 12.300]","[10.330, 12.330]",reproduced
+6,"[11.100, 12.425]","[11.100, 12.450]",reproduced
+7,"[11.500, 12.325]","[11.500, 12.350]",reproduced
+8,none,none,reproduced

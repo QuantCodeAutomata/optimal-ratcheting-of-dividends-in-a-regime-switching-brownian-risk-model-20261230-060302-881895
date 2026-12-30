@@ -1,0 +1,38 @@
+{
+  "dx": 0.025,
+  "reference_level": 10,
+  "x_max": 150.0,
+  "constants": {
+    "beta": 33.778830376555156,
+    "L_x": 16889.415188277577,
+    "L_c": 155331.71552940062,
+    "L": 155331.71552940062,
+    "L_estimate": 49.636153295269814,
+    "reference_kappa": 153260.1664069162,
+    "reference_slope_min": 0.002813126773697244,
+    "reference_slope_max": 8609.105481120165,
+    "reference_slope_jump_between_adjacent_rates": 2.38905493832427
+  },
+  "checks": {
+    "monotone_in_n": true,
+    "below_reference_value": true,
+    "error_below_bound_appendix_A": true,
+    "error_below_bound_estimated_L": true,
+    "error_decreasing": true,
+    "largest_error_over_delta": 48.0842946890637,
+    "increment_orders": [
+      0.65949288941317,
+      0.8570751896827521,
+      0.9470880323452452,
+      0.980325041557519,
+      0.992060067426178,
+      0.9965256193032427
+    ],
+    "kappa_min": 153259.9526530251,
+    "kappa_max": 153260.1664069162,
+    "slope_error_decreasing": true,
+    "slope_error_below_prop72_bound": true,
+    "slope_jump_between_adjacent_rates_first": 1167.446816422605,
+    "slope_jump_between_adjacent_rates_last": 9.553583527961308
+  }
+}

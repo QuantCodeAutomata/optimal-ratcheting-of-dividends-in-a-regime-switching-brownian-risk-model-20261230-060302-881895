@@ -1,0 +1,75 @@
+{
+  "dx": 0.025,
+  "dc": 0.025,
+  "right_boundary": 43.2,
+  "policy_iterations": 2534,
+  "levels_inherited": 0,
+  "max_complementarity_residual": 4.001909914563839e-12,
+  "min_value_increment": 0.0,
+  "max_first_omitted_node_gap": -0.022072154053115266,
+  "geometry": {
+    "regime1": {
+      "n_components": 1,
+      "n_enclosed_components": 0,
+      "components": [
+        {
+          "label": 1,
+          "cells": 156666,
+          "x_min": 0.025,
+          "x_max": 39.625,
+          "c_min": 8.0,
+          "c_max": 12.975000000000001,
+          "touches_ruin": true,
+          "touches_right_boundary": false,
+          "touches_lowest_rate": true,
+          "touches_highest_rate": true,
+          "enclosed": false
+        }
+      ],
+      "alternating_rate_min": null,
+      "alternating_rate_max": null,
+      "alternating_rate_count": 0
+    },
+    "regime2": {
+      "n_components": 2,
+      "n_enclosed_components": 1,
+      "components": [
+        {
+          "label": 2,
+          "cells": 20424,
+          "x_min": 0.375,
+          "x_max": 7.575,
+          "c_min": 9.125,
+          "c_max": 12.425,
+          "touches_ruin": false,
+          "touches_right_boundary": false,
+          "touches_lowest_rate": false,
+          "touches_highest_rate": false,
+          "enclosed": true
+        },
+        {
+          "label": 1,
+          "cells": 953,
+          "x_min": 0.025,
+          "x_max": 0.125,
+          "c_min": 8.0,
+          "c_max": 12.975000000000001,
+          "touches_ruin": true,
+          "touches_right_boundary": false,
+          "touches_lowest_rate": true,
+          "touches_highest_rate": true,
+          "enclosed": false
+        }
+      ],
+      "alternating_rate_min": 9.125,
+      "alternating_rate_max": 12.425,
+      "alternating_rate_count": 133
+    }
+  },
+  "regime1_structure": {
+    "single_threshold_at_every_rate": true,
+    "largest_continuation_surplus": 39.625,
+    "paper_all_action_from": 40.0,
+    "acts_everywhere_above_paper_surplus": true
+  }
+}

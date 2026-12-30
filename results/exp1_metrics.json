@@ -1,0 +1,90 @@
+{
+  "figure_8_1": {
+    "c": 20.0,
+    "rho": [
+      25.000000000000004,
+      25.0
+    ],
+    "limit_c_rho": [
+      500.00000000000006,
+      500.0
+    ],
+    "zeros_of_det_F_real": [
+      -16.00349940946483,
+      -0.035561076691630944,
+      0.0024404513427349374,
+      1.161620034813725
+    ],
+    "zeros_of_det_F_max_abs_imag": 0.0,
+    "negative_zeros": 2,
+    "positive_zeros": 2,
+    "lambda_minus": [
+      [
+        -0.03563269136273041,
+        0.002184797707407023
+      ],
+      [
+        0.5234047615934274,
+        -16.00342779479367
+      ]
+    ],
+    "max_abs_spectral_minus_expm": 3.751665644813329e-12,
+    "max_abs_spectral_minus_bvp": 9.213962925969099e-10,
+    "max_abs_ode_residual": 2.9103830456733704e-11,
+    "max_abs_value_at_zero": 0.0,
+    "min_increment_on_grid": 0.0002816882085880934,
+    "max_abs_gap_to_limit_at_x_max": 2.4122958407389206,
+    "limit_check_x": 2000.0,
+    "max_abs_gap_to_limit_at_limit_check_x": 1.1368683772161603e-13,
+    "slope_at_zero": [
+      16.72394682766023,
+      7740.011516600163
+    ],
+    "max_slope": 7740.011516600163,
+    "max_slope_at_x_max": 0.08578383739541731
+  },
+  "figure_8_3": {
+    "c": 13.0,
+    "rho": [
+      25.000000000000004,
+      25.0
+    ],
+    "limit_c_rho": [
+      325.00000000000006,
+      325.0
+    ],
+    "zeros_of_det_F_real": [
+      -93.05649584805806,
+      -0.13762032206664435,
+      0.0006385290702191944,
+      0.7296380618302976
+    ],
+    "zeros_of_det_F_max_abs_imag": 0.0,
+    "negative_zeros": 2,
+    "positive_zeros": 2,
+    "lambda_minus": [
+      [
+        -0.1376226701792633,
+        0.0009463838451887646
+      ],
+      [
+        0.23054491020932544,
+        -93.05649349994545
+      ]
+    ],
+    "max_abs_spectral_minus_expm": 3.183231456205249e-12,
+    "max_abs_spectral_minus_bvp": 1.1095266927441116e-09,
+    "max_abs_ode_residual": 3.019806626980426e-14,
+    "max_abs_value_at_zero": 0.0,
+    "min_increment_on_grid": 1.2107648217352107e-11,
+    "max_abs_gap_to_limit_at_x_max": 3.52148504134675e-07,
+    "limit_check_x": 2000.0,
+    "max_abs_gap_to_limit_at_limit_check_x": 5.684341886080802e-14,
+    "slope_at_zero": [
+      44.41979305857855,
+      30168.43329166412
+    ],
+    "max_slope": 30168.43329166412,
+    "max_slope_at_x_max": 4.846278549658117e-08
+  }
+}

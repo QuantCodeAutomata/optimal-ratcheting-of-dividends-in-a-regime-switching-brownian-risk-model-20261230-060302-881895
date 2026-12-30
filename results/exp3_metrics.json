@@ -1,0 +1,20 @@
+{
+  "identity_8_1": {
+    "dx": 0.00625,
+    "dc": 0.00625,
+    "boundary": 13.084375000000001,
+    "top_slope_regime2": 0.3660313882937375,
+    "value_gap_regime1": 233.97452950811484,
+    "right_side": 0.007319020816590083,
+    "right_side_over_half_sigma2": 0.006505796281413407,
+    "curvature_difference": 0.00656629567937286,
+    "relative_gap_left_vs_right": 0.009299307162798115,
+    "paper_value": 0.00651,
+    "verdict": "reproduced"
+  },
+  "curvature_difference_min": 0.006500036571687476,
+  "curvature_difference_max": 0.006566295689706494,
+  "curvature_difference_paper": 0.0065,
+  "max_complementarity_residual": 7.18397286103567e-11,
+  "largest_right_boundary": 126.45
+}

@@ -1,0 +1,10 @@
+quantity,at,value,intervals,paper,verdict
+lowest continuation rate at surplus,10,8.775,1,8.78,reproduced
+lowest continuation rate at surplus,20,10.95,1,10.95,reproduced
+lowest continuation rate at surplus,30,12.075,1,12.08,reproduced
+surplus threshold at rate,8,8.35,1,8.37,reproduced
+surplus threshold at rate,9,10.6,1,10.54,reproduced
+surplus threshold at rate,10,14.325,1,14.22,reproduced
+surplus threshold at rate,11,20.525,1,20.34,reproduced
+surplus threshold at rate,12,29.475,1,29.23,reproduced
+surplus threshold at rate,12.975,39.625,1,39.35,reproduced
